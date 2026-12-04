@@ -3,11 +3,7 @@ out/
 *.class
 
 # IntelliJ:
-.idea/workspace.xml
-.idea/usage.statistics.xml
-.idea/shelf/
-.idea/tasks.xml
-.idea/dictionaries/
+.idea/
 
 # Betriebssystem
 .DS_Store
