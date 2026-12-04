@@ -1,6 +1,6 @@
-package aufgabe_5;
+package Aufgabe05;
 
-public class Aufgabe {
+public class Aufgabe05 {
     public static void main(String[] args) {
         // FizzBuzz ist eine bekannte Aufgabe im Programmierumfeld.
         // Ziel dieser Aufgabe ist es jede Zahl von 1 bis 20 auszugeben.

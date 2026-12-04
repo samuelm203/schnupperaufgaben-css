@@ -1,6 +1,6 @@
-package aufgabe_3;
+package Aufgabe03;
 
-public class Aufgabe {
+public class Aufgabe03 {
     public static void main(String[] args) {
         // Nr. 1:
         // Erstelle eine Variable names x und weise ihr den Wert 15 zu. Prüfe dann, ob die Variable denn Wert 15 hat und falls ja, gib in der Konsole folgendes aus: Die Variable x ist 15.

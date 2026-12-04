@@ -1,6 +1,6 @@
-package aufgabe_1;
+package Aufgabe01;
 
-public class Aufgabe {
+public class Aufgabe01 {
     public static void main(String[] args) {
         // Erstelle eine Variable mit dem Namen lieblingsEssen und speichere darin dein Lieblingsessen.
 

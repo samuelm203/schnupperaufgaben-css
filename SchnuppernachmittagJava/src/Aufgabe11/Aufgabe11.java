@@ -1,6 +1,6 @@
-package aufgabe_11;
+package Aufgabe11;
 
-public class Aufgabe {
+public class Aufgabe11 {
    public static void main(String[] args) {
         /*
         Dein Programm soll einen Waldbrand simulieren. Zunächst besteht der Wald aus einem rechteckigen Raster (zweidimensionales Feld) aus Bäumen (B), Steinen (S) und leerem Waldboden (-). Die Verteilung, d.h. wo ein Baum, wo ein Stein und wo leerer Waldboden platziert wird, passiert zufällig, wenn der Wald erstellt wird. Nach Start der Simulation geschieht über einen Timer gesteuert in jedem Zeitschritt t folgendes:

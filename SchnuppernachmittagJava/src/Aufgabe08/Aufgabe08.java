@@ -1,8 +1,8 @@
-package aufgabe_8;
+package Aufgabe08;
 
 import java.util.Scanner;
 
-public class Aufgabe {
+public class Aufgabe08 {
    public static void main(String[] args) {
       // Programmiere einen einfachen Taschenrechner.
       // Zuerst wird nach der ersten Zahl gefragt, dann nach dem Operator und nach der zweiten Zahl.

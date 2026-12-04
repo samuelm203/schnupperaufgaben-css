@@ -1,8 +1,8 @@
-package aufgabe_7;
+package Aufgabe07;
 
 import java.util.Scanner;
 
-public class Aufgabe {
+public class Aufgabe07 {
     public static void main(String[] args) {
         // Erstelle ein Zahlen rate Spiel.
         // Der Spieler soll eine Zahl zwischen 1 und 100 eingeben.

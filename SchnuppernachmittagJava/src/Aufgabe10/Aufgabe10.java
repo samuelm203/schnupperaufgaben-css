@@ -1,8 +1,8 @@
-package aufgabe_10;
+package Aufgabe10;
 
 import java.util.Scanner;
 
-public class Aufgabe {
+public class Aufgabe10 {
    public static void main(String[] args) {
         /*
         Schreibe ein Programm, das einen Tannenbaum in die Konsole zeichnet. Der Benutzer soll eingeben können: wie hoch die Krone gezeichnet werden soll, wie breit und wie hoch der Stamm sein soll.
