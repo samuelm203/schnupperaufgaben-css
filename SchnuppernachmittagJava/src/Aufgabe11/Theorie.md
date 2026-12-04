@@ -27,6 +27,10 @@ die Länge des Arrays.
 
 Eine Kommazahl liest du mit `.nextDouble()` ein. Gib sie mit einem Punkt ein, z.B. `4.5`.
 
+**Achtung:** Ob ein Punkt oder ein Komma erwartet wird, hängt von der Spracheinstellung des Computers ab. Auf einem
+Schweizer System funktioniert `4.5`, auf einem deutschen oder österreichischen nur `4,5`. Wenn du mit
+`new Scanner(System.in).useLocale(java.util.Locale.US)` einen Scanner erstellst, funktioniert der Punkt überall.
+
 ```
 Scanner scanner = new Scanner(System.in);
 double note = scanner.nextDouble();

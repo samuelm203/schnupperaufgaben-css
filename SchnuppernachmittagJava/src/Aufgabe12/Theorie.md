@@ -81,3 +81,18 @@ if (random.nextDouble() < 0.3) {
     // passiert in etwa 30% der Fälle
 }
 ```
+
+## Warten
+
+Mit `Thread.sleep(500);` wartet dein Programm 500 Millisekunden, also eine halbe Sekunde.
+
+`Thread.sleep` kann theoretisch unterbrochen werden. Java verlangt deshalb, dass du das angibst. Ergänze dazu
+`throws InterruptedException` hinter `main(String[] args)`. Sonst lässt sich dein Programm nicht starten.
+
+```
+public static void main(String[] args) throws InterruptedException {
+    Thread.sleep(500);
+}
+```
+
+Verwendest du `Thread.sleep` in einer eigenen Methode, braucht auch diese Methode `throws InterruptedException`.

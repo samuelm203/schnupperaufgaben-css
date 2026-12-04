@@ -43,10 +43,11 @@ public class Aufgabe11 {
         }
 
         double durchschnitt = summe / noten.length;
-        // Auf zwei Stellen nach dem Komma runden
-        durchschnitt = Math.round(durchschnitt * 100) / 100.0;
+        // Nur für die Anzeige auf zwei Stellen nach dem Komma runden. Für "Bestanden"
+        // wird der genaue Wert verwendet, sonst würde z.B. 3.996 zu 4.0 aufgerundet.
+        double gerundet = Math.round(durchschnitt * 100) / 100.0;
 
-        System.out.println("Durchschnitt: " + durchschnitt);
+        System.out.println("Durchschnitt: " + gerundet);
         System.out.println("Beste Note: " + beste);
         System.out.println("Schlechteste Note: " + schlechteste);
 

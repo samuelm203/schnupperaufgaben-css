@@ -39,16 +39,27 @@ public class Aufgabe10 {
 
         Scanner scanner = new Scanner(System.in);
 
-        System.out.print("Wie hoch soll die Tannenbaumkrone werden? ");
-        int kroneHoehe = scanner.nextInt();
-
-        System.out.print("Wie breit soll der Stamm werden? ");
-        int stammBreite = scanner.nextInt();
-
-        System.out.print("Wie hoch soll der Stamm werden? ");
-        int stammHoehe = scanner.nextInt();
+        int kroneHoehe = leseZahl(scanner, "Wie hoch soll die Tannenbaumkrone werden? ");
+        int stammBreite = leseZahl(scanner, "Wie breit soll der Stamm werden? ");
+        int stammHoehe = leseZahl(scanner, "Wie hoch soll der Stamm werden? ");
 
         zeichneTannenbaum(kroneHoehe, stammBreite, stammHoehe);
+    }
+
+    public static int leseZahl(Scanner scanner, String frage) {
+        while (true) {
+            System.out.print(frage);
+            // Text statt einer Zahl würde das Programm abstürzen lassen
+            if (scanner.hasNextInt()) {
+                int zahl = scanner.nextInt();
+                if (zahl >= 1) {
+                    return zahl;
+                }
+            } else {
+                scanner.next(); // ungültige Eingabe verwerfen
+            }
+            System.out.println("Bitte gib eine ganze Zahl ab 1 ein.");
+        }
     }
 
     public static void zeichneTannenbaum(int kroneHoehe, int stammBreite, int stammHoehe) {

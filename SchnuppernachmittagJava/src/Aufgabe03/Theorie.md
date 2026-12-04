@@ -42,7 +42,7 @@ Jetzt können wir diese Operatoren bei einer `if-else` Bedingung anwenden.
 
 ### If-Abfrage ohne else:  
 
-In der Klammer steht die **Bedingung**, wenn diese zutrifft wird der Code in den geschwungenen Klammern (`{}`) ausgeführt.  
+In der Klammer steht die **Bedingung**, wenn diese zutrifft wird der Code in den geschweiften Klammern (`{}`) ausgeführt.  
 **Beispiel:** 
 ```
 int zahl = 5;

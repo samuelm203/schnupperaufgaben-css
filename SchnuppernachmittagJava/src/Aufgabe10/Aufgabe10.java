@@ -3,7 +3,7 @@ package Aufgabe10;
 import java.util.Scanner;
 
 public class Aufgabe10 {
-   public static void main(String[] args) {
+    public static void main(String[] args) {
         /*
         Schreibe ein Programm, das einen Tannenbaum in die Konsole zeichnet. Der Benutzer soll eingeben können: wie hoch die Krone gezeichnet werden soll, wie breit und wie hoch der Stamm sein soll.
         Das Programm soll ungefähr so aussehen.
@@ -37,5 +37,5 @@ public class Aufgabe10 {
           Es sollte die Methoden baumStamm, baumKrone und zeile geben (siehe Theorie.md).
         */
 
-   }
+    }
 }

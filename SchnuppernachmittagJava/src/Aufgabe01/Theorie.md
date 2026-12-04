@@ -50,8 +50,8 @@ System.out.println("hallo" + variable1 + variable2);
 
 #### WICHTIG: Wenn du eine Variable verwenden möchtest, schreibst du sie NICHT in Gänsefüsschen.
 
-Grundsätzlich schreibt man jeglichen Text (natürlich ausser Variablen) in Gänsefüsschen, hingegen Zahlen ohne
-diese Sonderzeichen geschrieben werden.
+Grundsätzlich schreibt man jeglichen Text (natürlich ausser Variablen) in Gänsefüsschen, während man Zahlen ohne
+Gänsefüsschen schreibt.
 
 ---
 

@@ -4,7 +4,7 @@ import java.util.Random;
 import java.util.Scanner;
 
 public class Aufgabe12 {
-   public static void main(String[] args) {
+    public static void main(String[] args) {
         /*
         Dein Programm soll einen Waldbrand simulieren. Zunächst besteht der Wald aus einem rechteckigen Raster (zweidimensionales Feld) aus Bäumen (B), Steinen (S) und leerem Waldboden (-). Die Verteilung, d.h. wo ein Baum, wo ein Stein und wo leerer Waldboden platziert wird, passiert zufällig, wenn der Wald erstellt wird. Nach Start der Simulation geschieht über einen Timer gesteuert in jedem Zeitschritt t folgendes:
 
@@ -22,10 +22,11 @@ public class Aufgabe12 {
         - Berechne jeden neuen Zeitschritt in einem neuen Array und lies dabei nur aus dem alten.
           So können frisch entzündete Bäume ihre Nachbarn erst im nächsten Schritt anzünden.
         - Mit Thread.sleep(500); wartet dein Programm eine halbe Sekunde (das ist dein Timer).
+          Dafür braucht main den Zusatz "throws InterruptedException" (siehe Theorie.md, Abschnitt "Warten").
 
         Als Zusatz kannst du alles noch mit Methoden lösen.
         Sinnvolle Methoden sind zum Beispiel erstelleWald, zeichneWald und naechsterSchritt.
         */
 
-   }
+    }
 }
