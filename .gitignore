@@ -2,8 +2,14 @@
 out/
 *.class
 
-# IntelliJ:
-.idea/
+# IntelliJ: Projektkonfiguration (.idea/, *.iml) wird versioniert,
+# damit das Projekt nach dem Klonen direkt funktioniert.
+# Persönliche Einstellungen werden ausgeschlossen:
+.idea/workspace.xml
+.idea/shelf/
+.idea/usage.statistics.xml
+.idea/tasks.xml
+.idea/dictionaries/
 
 # Betriebssystem
 .DS_Store

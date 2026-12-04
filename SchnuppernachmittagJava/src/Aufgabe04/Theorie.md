@@ -2,11 +2,11 @@
 
 ## Schlaufen
 
-Schlaufen werden dazu verwendet um Abläufe in einem Programm **mehrmals auszuführen**.
+Schlaufen werden dazu verwendet, Abläufe in einem Programm **mehrmals auszuführen**.
 
 ### While-Schlaufe
 
-Eine **While-Schlaufe** wieder holt den Code in den geschwungenen Klammern, solange die Bedingung zutrifft.
+Eine **While-Schlaufe** wiederholt den Code in den geschweiften Klammern, solange die Bedingung zutrifft.
 
 ```
 int x = 0;
@@ -18,20 +18,20 @@ while (x <= y) {
 }
 ```
 
-Ergibt: `1` `2` `3` `4` `5` `6` `7` `8` `9` `10`
+Ergibt: `0` `1` `2` `3` `4` `5` `6` `7` `8` `9` `10`
 
-`while` -> Definiertes Schlüsselwort (wie if) kennzeichnet eine While-Schlaufe  
-`(x <= y)` -> Code wird ausgeführt so lange diese Bedingung zutrifft.
+`while` -> Definiertes Schlüsselwort (wie `if`), kennzeichnet eine While-Schlaufe  
+`(x <= y)` -> Der Code wird ausgeführt, solange diese Bedingung zutrifft.
 
-Bei diesem Beispiel werden zwei Variablen erstellt. `x` ist kleiner oder gleich `y` und der Code in der Schlaufe
-wird ausgeführt.  
-In der Schlaufe wird  `x` um 1 erhöht. Dann wird wieder überprüft, ob `x` kleiner oder gleich `y` ist.  
+Bei diesem Beispiel werden zwei Variablen erstellt. `x` ist kleiner oder gleich `y`, also wird der Code in der
+Schlaufe ausgeführt.  
+In der Schlaufe wird `x` um 1 erhöht. Dann wird wieder überprüft, ob `x` kleiner oder gleich `y` ist.  
 Das passiert jetzt so lange, bis `x` grösser als `y` ist. Dann geht das Programm nach der Schlaufe weiter.
 
 ### For-Schlaufe
 
-Eine For-Schlaufe funktinoiert gleich, wie die While-Schlaufe, nur dass man die **hochzuzählende Variable** direkt im *
-*Kopf der Schlaufe** erstellt und hochzählt.
+Eine For-Schlaufe funktioniert gleich wie die While-Schlaufe, nur dass man die **hochzuzählende Variable** direkt im
+**Kopf der Schlaufe** erstellt und hochzählt.
 
 ```
 for(int x = 0; x <= 10; x++) {
@@ -39,12 +39,14 @@ for(int x = 0; x <= 10; x++) {
 }
 ```
 
-`for` -> Definiertes Schlüsselwort (wie if) kennzeichnet eine For-Schlaufe  
-`int x = 0;` -> Erstes Segment, hier wird eine Variable erstellt.  
-`x <= 10;` -> Zweites Segment, die Bedingung, solange diese erfüllt ist, wird der Code in der Schlaufe ausgeführt.  
-`x ++;` -> Drittes Segment, nach jedem Durchlauf wird die Variabel hochgezählt. 
+Ergibt: `0` `1` `2` `3` `4` `5` `6` `7` `8` `9` `10`
 
-`x++` macht dasselbe, wie `x = x + 1` 
+`for` -> Definiertes Schlüsselwort (wie `if`), kennzeichnet eine For-Schlaufe  
+`int x = 0;` -> Erstes Segment: Hier wird eine Variable erstellt.  
+`x <= 10;` -> Zweites Segment: Die Bedingung. Solange sie erfüllt ist, wird der Code in der Schlaufe ausgeführt.  
+`x++` -> Drittes Segment: Nach jedem Durchlauf wird die Variable hochgezählt.
+
+`x++` macht dasselbe wie `x = x + 1`.
 
 **Beispiel:**
 ```

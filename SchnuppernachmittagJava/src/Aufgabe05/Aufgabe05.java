@@ -8,7 +8,7 @@ public class Aufgabe05 {
         // Ist die Zahl durch 5 teilbar, gibt dein Programm "Buzz" aus.
         // Somit fallen "Fizz" und "Buzz" bei der 15. Stelle zusammen. Dabei soll "FizzBuzz" ausgegeben werden,
         // wenn die Zahl durch 3, sowie 5 teilbar ist.
-        // Verwende das Operationszeichen % (Theorie ), welches den Rest einer Division zurückgibt.
+        // Verwende das Operationszeichen % (siehe Theorie), welches den Rest einer Division zurückgibt.
 
         // 15 % 3 = 0
         // 5 % 3 = 2

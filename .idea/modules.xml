@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/Aufgaben_Schnuppertage.iml" filepath="$PROJECT_DIR$/.idea/Aufgaben_Schnuppertage.iml" />
+      <module fileurl="file://$PROJECT_DIR$/SchnuppernachmittagJava/Schnuppertag.iml" filepath="$PROJECT_DIR$/SchnuppernachmittagJava/Schnuppertag.iml" />
+      <module fileurl="file://$PROJECT_DIR$/SchnuppernachmittagJavaLoesungen/Loesungen_javaAufgaben.iml" filepath="$PROJECT_DIR$/SchnuppernachmittagJavaLoesungen/Loesungen_javaAufgaben.iml" />
+    </modules>
+  </component>
+</project>
