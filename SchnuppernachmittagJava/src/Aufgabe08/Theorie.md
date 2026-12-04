@@ -4,17 +4,17 @@
 
 Damit du einen String in einen Integer umwandeln kannst, kannst du den Code von unten verwenden.
 ```
-int number = Integer.parseInt("2")
+int number = Integer.parseInt("2");
 ```
 
 ## Switch-Case
 
-Ein `switch case` verwendet man , um mehrere Bedingungen nacheinander zu prüfen.  
+Ein `switch case` verwendet man, um mehrere Bedingungen nacheinander zu prüfen.  
 **Beispiel:**
 ```
 switch (operator) {
     case "+":
-        System.out.println("Addtion");
+        System.out.println("Addition");
         break;
     case "-":
         System.out.println("Subtraktion");

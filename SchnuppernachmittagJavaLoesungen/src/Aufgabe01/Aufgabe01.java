@@ -10,7 +10,7 @@ public class Aufgabe01 {
 
         int alter = 19;
 
-        // Gebe jetzt diesen Satz mithilfe der Variablen aus:
+        // Gib jetzt diesen Satz mithilfe der Variablen aus:
         // Mein Alter ist <alter> und mein Lieblingsessen ist <lieblingsEssen>.
 
         System.out.println("Mein Alter ist " + alter + " und mein Lieblingsessen ist " + lieblingsEssen + ".");

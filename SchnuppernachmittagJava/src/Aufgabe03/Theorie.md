@@ -5,7 +5,7 @@
 In Java gibt es die folgenden **Operatoren**: 
 ```
 + : Addition. Zahlen oder auch Zeichenketten (Strings) addieren/zusammenfügen.
-- : Subtrakion. Zahlen subtrahieren.
+- : Subtraktion. Zahlen subtrahieren.
 * : Multiplikation. Zahlen multiplizieren.
 / : Division. Zahlen dividieren.
 ```
@@ -30,7 +30,7 @@ Division von zwei Zahlen.
 **Beispiele:**
 ```
 15 % 5 = 0 -> 15 geteilt durch 5 gibt 3 mit Rest 0
-16 % 5 = 1 -> Gibt einen Rest von 1, da 15 die nächst teilbare Zahl ist
+16 % 5 = 1 -> Gibt einen Rest von 1, da 15 die nächstkleinere durch 5 teilbare Zahl ist
 32 % 9 = 5
 
 (35 % 5 == 0) -> überprüfen, ob 35 ohne Rest durch 5 teilbar ist
@@ -56,7 +56,7 @@ Hier trifft die Bedingung zu, denn die Variable `zahl` (Wert 5) ist gleich `5`. 
 
 ### If-Abfrage mit else:
 
-Sollte die Bedingungn nicht zutreffen, tritt (falls vorhanden) der `else` Fall ein und der Code im `else{}` wird ausgeführt.  
+Sollte die Bedingung nicht zutreffen, tritt (falls vorhanden) der `else` Fall ein und der Code im `else{}` wird ausgeführt.  
 **Beispiel:**
 ```
 int zahl = 37;
@@ -64,10 +64,11 @@ int zahl = 37;
 if(zahl != 5) {
     System.out.println("Die Zahl ist nicht 5.");
 } else {
-    System.out.println("Die Zahl ist nicht 5.");
+    System.out.println("Die Zahl ist 5.");
 }
 ```
-Wenn zahl jetzt 5 wäre, würde der If-Block übersprungen und die Ausgabe nicht ausgeführt werden.
+Hier wird `Die Zahl ist nicht 5.` ausgegeben. Wenn `zahl` jetzt 5 wäre, würde der If-Block übersprungen und
+stattdessen der `else`-Block ausgeführt: `Die Zahl ist 5.`
 
 ### If-Abfrage mit else-if
 

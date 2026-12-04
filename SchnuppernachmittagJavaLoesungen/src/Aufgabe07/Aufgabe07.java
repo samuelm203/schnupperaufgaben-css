@@ -17,6 +17,12 @@ public class Aufgabe07 {
         int versuche = 0;
         while (versuche < maxVersuche) {
             System.out.print("Deine Zahl: ");
+            // Text statt einer Zahl würde das Programm abstürzen lassen
+            if (!scanner.hasNextInt()) {
+                System.out.println("Bitte gib eine ganze Zahl ein.");
+                scanner.next(); // ungültige Eingabe verwerfen
+                continue;
+            }
             int eingabe = scanner.nextInt();
 
             // Ungültige Eingaben zählen nicht als Versuch

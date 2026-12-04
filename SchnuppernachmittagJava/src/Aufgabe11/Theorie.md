@@ -6,91 +6,71 @@ Ein **Array** speichert mehrere Werte vom gleichen Datentyp unter einem Namen. S
 vor, die von 0 an nummeriert sind.
 
 ```
-char[] reihe = new char[5];
+double[] noten = new double[5];
 ```
 
-`char[]` -> Ein Array, das Zeichen (`char`) speichert. Ein `char` ist ein einzelnes Zeichen in einfachen
-Hochkommas, z.B. `'B'`.  
-`new char[5]` -> Erstellt ein Array mit 5 Plätzen (Nummer 0 bis 4).
+`double[]` -> Ein Array, das Kommazahlen (`double`) speichert. Für ganze Zahlen verwendest du `int[]`.  
+`new double[5]` -> Erstellt ein Array mit 5 Plätzen (Nummer 0 bis 4).
 
 ```
-reihe[0] = 'B';
-reihe[4] = 'S';
-System.out.println(reihe[0]);
+noten[0] = 5.5;
+noten[4] = 4.0;
+System.out.println(noten[0]);
 ```
 
-Ergibt: `B`
+Ergibt: `5.5`
 
-**Achtung:** Der erste Platz hat die Nummer `0`, der letzte die Nummer `länge - 1`. Mit `reihe.length` bekommst du
+**Achtung:** Der erste Platz hat die Nummer `0`, der letzte die Nummer `länge - 1`. Mit `noten.length` bekommst du
 die Länge des Arrays.
 
-## Zweidimensionale Arrays
+### Kommazahlen einlesen
 
-Ein **zweidimensionales Array** ist ein Raster aus Zeilen und Spalten, wie ein Schachbrett oder eine Tabelle. Genau
-das brauchst du für den Wald.
-
-```
-char[][] wald = new char[3][4]; // 3 Zeilen, 4 Spalten
-```
-
-Auf ein Feld greifst du mit zwei Nummern zu: zuerst die Zeile, dann die Spalte.
-```
-wald[0][0] = 'B'; // oben links
-wald[2][3] = 'S'; // unten rechts
-```
-
-`wald.length` -> Anzahl Zeilen (hier 3)  
-`wald[0].length` -> Anzahl Spalten (hier 4)
-
-### Durch alle Felder gehen
-
-Mit zwei verschachtelten Schlaufen kommst du an jedes Feld: die äussere geht durch die Zeilen, die innere durch die
-Spalten.
+Eine Kommazahl liest du mit `.nextDouble()` ein. Gib sie mit einem Punkt ein, z.B. `4.5`.
 
 ```
-for (int zeile = 0; zeile < wald.length; zeile++) {
-    for (int spalte = 0; spalte < wald[0].length; spalte++) {
-        wald[zeile][spalte] = '-';
-        System.out.print(wald[zeile][spalte] + " ");
-    }
-    System.out.println(); // nach jeder Zeile eine neue Zeile beginnen
+Scanner scanner = new Scanner(System.in);
+double note = scanner.nextDouble();
+```
+
+### Durch alle Plätze gehen
+
+Mit einer For-Schlaufe kommst du an jeden Platz im Array. Die Zählvariable ist dabei die Nummer des Platzes.
+
+```
+int[] zahlen = {3, 8, 1};
+
+for (int i = 0; i < zahlen.length; i++) {
+    System.out.println("Platz " + i + ": " + zahlen[i]);
 }
 ```
 
 Ergibt:  
-`- - - -`  
-`- - - -`  
-`- - - -`
+`Platz 0: 3`  
+`Platz 1: 8`  
+`Platz 2: 1`
 
-### Nachbarn finden
+`{3, 8, 1}` -> So kannst du ein Array direkt mit Werten füllen.  
+`i < zahlen.length` -> Die Schlaufe läuft genau so oft, wie das Array Plätze hat.
 
-Die Nachbarn von einem Feld `[zeile][spalte]` liegen eine Zeile und/oder eine Spalte daneben:
+### Zusammenzählen
 
-```
-[zeile-1][spalte-1]  [zeile-1][spalte]  [zeile-1][spalte+1]
-[zeile  ][spalte-1]     DAS FELD        [zeile  ][spalte+1]
-[zeile+1][spalte-1]  [zeile+1][spalte]  [zeile+1][spalte+1]
-```
-
-**Achtung am Rand:** Ein Feld in der obersten Zeile hat keine Nachbarn darüber. Wenn du trotzdem auf
-`wald[-1][spalte]` zugreifst, stürzt dein Programm ab (`ArrayIndexOutOfBoundsException`). Prüfe deshalb immer
-zuerst, ob die Nummer gültig ist:
+Damit du alle Werte zusammenzählen kannst, brauchst du eine Variable ausserhalb der Schlaufe. In jedem Durchgang
+zählst du den aktuellen Wert dazu.
 
 ```
-if (zeile >= 0 && zeile < wald.length && spalte >= 0 && spalte < wald[0].length) {
-    // Feld existiert
+int[] zahlen = {3, 8, 1};
+int summe = 0;
+
+for (int i = 0; i < zahlen.length; i++) {
+    summe = summe + zahlen[i];
 }
+
+System.out.println(summe);
 ```
 
-## Zufall
+Ergibt: `12`
 
-Mit `random.nextDouble()` bekommst du eine Zufallszahl zwischen 0 und 1. Damit kannst du Wahrscheinlichkeiten
-umsetzen:
+**Tipp für den Durchschnitt:** Teile die Summe durch die Anzahl Werte (`noten.length`).
 
-```
-Random random = new Random();
-
-if (random.nextDouble() < 0.3) {
-    // passiert in etwa 30% der Fälle
-}
-```
+**Tipp für die beste Note:** Merke dir in einer Variable die bisher beste Note. Starte mit der ersten Note
+(`noten[0]`) und vergleiche in der Schlaufe jede Note damit. Ist eine Note besser, merkst du dir stattdessen diese.

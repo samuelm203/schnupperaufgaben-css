@@ -10,7 +10,7 @@ public class Aufgabe07 {
         // Wenn die Zahl höher als die zufällig generierte Zahl ist, so gib "zu hoch" aus.
         // Ist sie hingegen tiefer als die zufällige Zahl, so gib "zu tief" aus.
         // Wenn der Spieler die richtige Zahl erraten hat, schreibe "Gratulation, du hast es geschafft!" in die Konsole.
-        // Wenn der Spieler mehr als 5 Versuche ohne korrektes Raten hatte, so gib in der Konsole "Niederlage" aus und beende das Spiel.
+        // Wenn der Spieler die Zahl nach 5 Versuchen nicht erraten hat, so gib in der Konsole "Niederlage" aus und beende das Spiel.
 
 
     }

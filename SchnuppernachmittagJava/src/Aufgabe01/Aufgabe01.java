@@ -6,7 +6,7 @@ public class Aufgabe01 {
 
         // Erstelle eine Variable mit dem Namen alter und speichere darin dein Alter.
 
-        // Gebe jetzt diesen Satz mithilfe der Variablen aus:
+        // Gib jetzt diesen Satz mithilfe der Variablen aus:
         // Mein Alter ist <alter> und mein Lieblingsessen ist <lieblingsEssen>.
 
     }

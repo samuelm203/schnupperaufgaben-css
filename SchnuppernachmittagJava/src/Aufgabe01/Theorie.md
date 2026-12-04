@@ -7,7 +7,7 @@ Eine Variable verwenden wir, um eine Zahl oder eine Zeichenkette zu speichern, s
 wiederverwenden können.
 
 Du kannst es dir wie eine Kartonkiste vorstellen. Du legst eine Zahl in eine Kiste und später, wenn du den Inhalt
-wieder benötigst, kannst du den Karton öffnen und den Inhalt herausnehmen. Du kannst der Wert in der Kartonkiste auch
+wieder benötigst, kannst du den Karton öffnen und den Inhalt herausnehmen. Du kannst den Wert in der Kartonkiste auch
 ändern.
 
 **Aufbau einer Variable:**
@@ -19,8 +19,8 @@ String variableName = "Zeichenkette";
 Eine Variable besteht aus einem **Datentypen**, wie int oder String und einem **Namen**.
 Den Namen kannst du selber setzen, er darf jedoch keine Leerzeichen beinhalten.
 
-[String] -> Wird verwendet, um eine Variable mit Zeichen zu erstellen. Der Inhalt muss immer in Hochkommas
-stehen.  
+[String] -> Wird verwendet, um eine Variable mit Zeichen zu erstellen. Der Inhalt muss immer in Anführungszeichen
+(Gänsefüsschen `"`) stehen.  
 [int] -> Wird verwendet, um eine Variable mit Zahlen zu erstellen. Die Variable kann nichts anderes als eine Zahl
 beinhalten.
 
@@ -34,7 +34,7 @@ benennen. Es gibt jedoch einige Einschränkungen, auf welche wir jetzt nicht nä
 ## Ausgabe in der Konsole
 
 ### Einfache Ausgabe
-Du kannst jegliche sachen in der Konsole ausgeben, und zwar wie folgt:
+Du kannst jegliche Sachen in der Konsole ausgeben, und zwar wie folgt:
 ```
 System.out.println("Hallo Welt");
 
@@ -50,7 +50,7 @@ System.out.println("hallo" + variable1 + variable2);
 
 #### WICHTIG: Wenn du eine Variable verwenden möchtest, schreibst du sie NICHT in Gänsefüsschen.
 
-Grundsätzlich schreibt man jeglichen Text (natürlich ausser Variablen) in Gänsefüssen, hingegen Zahlen ohne
+Grundsätzlich schreibt man jeglichen Text (natürlich ausser Variablen) in Gänsefüsschen, hingegen Zahlen ohne
 diese Sonderzeichen geschrieben werden.
 
 ---

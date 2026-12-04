@@ -1,28 +1,24 @@
 package Aufgabe11;
 
+import java.util.Scanner;
+
 public class Aufgabe11 {
    public static void main(String[] args) {
-        /*
-        Dein Programm soll einen Waldbrand simulieren. Zunächst besteht der Wald aus einem rechteckigen Raster (zweidimensionales Feld) aus Bäumen (B), Steinen (S) und leerem Waldboden (-). Die Verteilung, d.h. wo ein Baum, wo ein Stein und wo leerer Waldboden platziert wird, passiert zufällig, wenn der Wald erstellt wird. Nach Start der Simulation geschieht über einen Timer gesteuert in jedem Zeitschritt t folgendes:
+      // Programmiere einen Notenrechner.
+      // Der Benutzer gibt nacheinander 5 Noten ein (z.B. 4.5). Speichere die Noten in einem Array (siehe Theorie.md).
+      // Gib danach den Durchschnitt, die beste und die schlechteste Note aus.
 
-        Jeder Baum wird sich mit einer kleinen Wahrscheinlichkeit von z entzünden (Funken, Blitze, weggeworfene Zigarettenstummel, etc.). Brennende Bäume werden mit dem Buchstaben F (Feuer) bezeichnet.
-        Jeder Baum (B), der einen brennenden Nachbarn (F) hat, wird in jedem Fall auch zu brennen beginnen (F). Jedoch können Bäume, die im Zeitschritt t zu brennen beginnen, erst im nächsten Zeitschritt (t + 1) die umliegenden Bäume entfachen.
-        Sobald ein brennender Baum (F) alle umliegenden Bäume entfacht hat, verglüht er (f).
-        Verglühte Bäume (f) werden schliesslich zu einem leeren Stück Waldboden und damit zu Humus (-).
-        Auf jedem leeren Stück Waldboden, respektive Humus (-) wird mit einer geringen Wahrscheinlichkeit w ein neuer Baum (B) wachsen.
-        Steine (S) können nicht brennen und an deren Stelle wird auch nie ein neues Bäumchen (B) keimen.
+      // Beispiel:
+      // Note 1: 5
+      // Note 2: 4.5
+      // Note 3: 3.5
+      // Note 4: 6
+      // Note 5: 4
+      // Durchschnitt: 4.6
+      // Beste Note: 6.0
+      // Schlechteste Note: 3.5
 
-        Bevor er die Simulation startet, soll der Benutzer die Wahrscheinlichkeiten z (Funken entzündung) und w (Wachstum) sowie die Breite und die Tiefe des Waldes eingeben können. Nach jedem Zeitschritt wird der Wald neu gezeichnet.
-
-        Tipps:
-        - Für das Raster eignet sich ein zweidimensionales Array: char[][] wald (siehe Theorie.md).
-        - Berechne jeden neuen Zeitschritt in einem neuen Array und lies dabei nur aus dem alten.
-          So können frisch entzündete Bäume ihre Nachbarn erst im nächsten Schritt anzünden.
-        - Mit Thread.sleep(500); wartet dein Programm eine halbe Sekunde (das ist dein Timer).
-
-        Als Zusatz kannst du alles noch mit Methoden lösen.
-        Sinnvolle Methoden sind zum Beispiel erstelleWald, zeichneWald und naechsterSchritt.
-        */
+      // Zusatz: Ist der Durchschnitt 4 oder höher, gib "Bestanden" aus, sonst "Nicht bestanden".
 
    }
 }
