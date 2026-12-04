@@ -9,7 +9,7 @@ public class Aufgabe10 {
         Das Programm soll ungefähr so aussehen.
 
 
-                Wie hoch soll die Tannenbaum Krone werden?
+                Wie hoch soll die Tannenbaumkrone werden?
                 10
                 Wie breit soll der Stamm werden?
                 10
@@ -39,7 +39,7 @@ public class Aufgabe10 {
 
         Scanner scanner = new Scanner(System.in);
 
-        System.out.print("Wie hoch soll die Tannenbaum Krone werden? ");
+        System.out.print("Wie hoch soll die Tannenbaumkrone werden? ");
         int kroneHoehe = scanner.nextInt();
 
         System.out.print("Wie breit soll der Stamm werden? ");

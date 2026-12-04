@@ -14,8 +14,14 @@ public class Aufgabe11 {
 
         Bevor er die Simulation startet, soll der Benutzer die Wahrscheinlichkeiten z (Funken entzündung) und w (Wachstum) sowie die Breite und die Tiefe des Waldes eingeben können. Nach jedem Zeitschritt wird der Wald neu gezeichnet.
 
+        Tipps:
+        - Für das Raster eignet sich ein zweidimensionales Array: char[][] wald (siehe Theorie.md).
+        - Berechne jeden neuen Zeitschritt in einem neuen Array und lies dabei nur aus dem alten.
+          So können frisch entzündete Bäume ihre Nachbarn erst im nächsten Schritt anzünden.
+        - Mit Thread.sleep(500); wartet dein Programm eine halbe Sekunde (das ist dein Timer).
+
         Als Zusatz kannst du alles noch mit Methoden lösen.
-        Es sollte die Methoden baumStamm, baumKrone und eine Zeile geben.
+        Sinnvolle Methoden sind zum Beispiel erstelleWald, zeichneWald und naechsterSchritt.
         */
 
    }

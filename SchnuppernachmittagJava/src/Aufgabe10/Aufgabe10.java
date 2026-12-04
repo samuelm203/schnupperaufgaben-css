@@ -34,7 +34,7 @@ public class Aufgabe10 {
                     **********
 
           Als Zusatz kannst du alles noch mit Methoden lösen.
-          Es sollte die Methoden baumStamm, baumKrone und eine Zeile geben.
+          Es sollte die Methoden baumStamm, baumKrone und zeile geben (siehe Theorie.md).
         */
 
    }
