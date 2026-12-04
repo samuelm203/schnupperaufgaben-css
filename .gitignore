@@ -1,0 +1,15 @@
+# Kompilierte Java-Dateien
+out/
+*.class
+
+# IntelliJ:
+.idea/workspace.xml
+.idea/usage.statistics.xml
+.idea/shelf/
+.idea/tasks.xml
+.idea/dictionaries/
+
+# Betriebssystem
+.DS_Store
+Thumbs.db
+desktop.ini
